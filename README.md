@@ -44,7 +44,7 @@ content without modifying source code.
 <details>
 <summary>View full website</summary>
 
-![Dark Mode](screenshots/home-dark.webp)
+![Dark Mode](screenshots/home-dark.jpeg)
 
 </details>
 
