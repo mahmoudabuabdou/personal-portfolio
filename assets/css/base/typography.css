@@ -1,0 +1,7 @@
+body { font-family: var(--font-family); line-height: 1.5; }
+.section-header, .section-title { text-align: center; }
+.section-tag, .section-title > span { color: #60a5fa; font-size: 15px; font-weight: 600; }
+.section-title { margin-bottom: 60px; }
+h2.section-title { margin: 15px 0 20px; font-size: clamp(28px, 4vw, 42px); }
+.section-title h2 { font-size: clamp(28px, 4vw, 42px); }
+.section-subtitle { color: var(--text-light); line-height: 1.8; max-width: 700px; margin: 0 auto; }

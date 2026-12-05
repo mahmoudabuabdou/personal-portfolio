@@ -1,0 +1,103 @@
+/*==============================
+            LOADER
+==============================*/
+
+.loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#09090B;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999999;
+
+    transition:.7s;
+
+}
+
+.loader.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+.loader__content{
+
+    text-align:center;
+
+}
+
+.loader__logo{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    border:2px solid var(--primary);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    font-weight:800;
+
+    margin:auto;
+
+    color:#fff;
+
+}
+
+.loader__line{
+
+    width:220px;
+
+    height:5px;
+
+    background:#18181B;
+
+    margin-top:35px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.loader__line span{
+
+    display:block;
+
+    width:0;
+
+    height:100%;
+
+    background:var(--primary);
+
+    animation:loading 2s linear forwards;
+
+}
+
+@keyframes loading{
+
+    100%{
+
+        width:100%;
+
+    }
+
+}

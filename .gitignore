@@ -1,0 +1,37 @@
+
+# Database credentials and local data
+/database/config.php
+/database/local-state.php*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Uploaded files
+/uploads/
+/assets/uploads/*
+!/assets/uploads/.htaccess
+/assets/documents/
+
+# Backups and private data
+*.sql
+!/database/portfolio.sql
+*.zip
+*.rar
+*.bak
+*.log
+*.tmp
+*.pdf
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Editor settings
+/.vscode/
+/.idea/
+
+# System files
+.DS_Store
+Thumbs.db

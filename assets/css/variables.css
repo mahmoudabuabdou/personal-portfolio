@@ -1,0 +1,75 @@
+/* ===========================================
+   PORTFOLIO DESIGN SYSTEM
+   Author : Mahmoud Abu Abdo
+=========================================== */
+
+:root{
+
+    /* ========= COLORS ========= */
+
+    --primary:#2563EB;
+    --primary-hover:#1D4ED8;
+
+    --secondary:#06B6D4;
+
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --background:#09090B;
+    --surface:#18181B;
+    --surface-light:#27272A;
+
+    --white:#FFFFFF;
+
+    --text:#F4F4F5;
+    --text-light:#A1A1AA;
+
+    --border:#27272A;
+
+    /* ========= FONT ========= */
+
+    --font-family:'Inter',sans-serif;
+
+    /* ========= FONT SIZE ========= */
+
+    --fs-xs:12px;
+    --fs-sm:14px;
+    --fs-md:16px;
+    --fs-lg:18px;
+    --fs-xl:22px;
+    --fs-2xl:30px;
+    --fs-3xl:42px;
+    --fs-4xl:56px;
+
+    /* ========= FONT WEIGHT ========= */
+
+    --fw-light:300;
+    --fw-regular:400;
+    --fw-medium:500;
+    --fw-semibold:600;
+    --fw-bold:700;
+    --fw-black:800;
+
+    /* ========= BORDER ========= */
+
+    --radius-sm:8px;
+    --radius-md:12px;
+    --radius-lg:20px;
+    --radius-xl:30px;
+
+    /* ========= SHADOW ========= */
+
+    --shadow:
+
+        0 20px 50px rgba(0,0,0,.25);
+
+    /* ========= TRANSITION ========= */
+
+    --transition:.35s ease;
+
+    /* ========= CONTAINER ========= */
+
+    --container:1300px;
+
+}

@@ -1,0 +1,79 @@
+@media(max-width:980px){
+    .nav{min-height:70px;flex-wrap:wrap;gap:12px;padding-block:12px}
+    .nav-menu{flex-basis:100%;order:3;flex-wrap:wrap;padding-block:4px 10px}
+    .nav-ready .menu-toggle{display:inline-flex}
+    .nav-ready .nav-menu{display:none}
+    .nav-ready.menu-open .nav-menu{display:flex;flex-direction:column;align-items:stretch;gap:0;max-height:65vh;overflow-y:auto}
+    .nav-ready .nav-menu a{padding:11px 12px;border-bottom:1px solid var(--line)}
+    .nav-menu a[aria-current]::after{display:none}
+    .hero{padding-top:50px}
+    .hero-grid{gap:30px;min-height:auto}
+    .hero h1{font-size:clamp(38px,6vw,62px)}
+    .portrait-inner{height:330px}
+    .about-grid{gap:35px}
+    .service-grid,.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .section{padding:72px 0}
+    .stack-strip{margin-top:38px}
+}
+@media(max-width:720px){
+    html{scroll-padding-top:85px}
+    .container{width:calc(100% - 36px)}
+    .hero{padding-top:38px}
+    .hero-grid,.about-grid,.contact-grid,.detail-grid{grid-template-columns:minmax(0,1fr)}
+    .hero-copy{text-align:start}
+    .hero h1{font-size:clamp(39px,9vw,61px);margin-top:17px;margin-bottom:16px}
+    .hero-lead{font-size:19px}
+    .hero-description{font-size:15px}
+    .hero-meta{margin-top:22px;gap:12px}
+    .hero-visual{width:min(100%,340px);padding:10px 14px 25px;justify-self:center}
+    .portrait-inner{height:330px;min-height:0;max-height:none}
+    .code-note{inset-inline-start:0}
+    .stack-strip{flex-direction:column;align-items:flex-start;gap:10px;margin-top:30px}
+    .stack-strip>div{justify-content:flex-start;gap:12px 20px}
+    .section{padding:58px 0}
+    .section-heading{margin-bottom:26px}
+    .section-heading h2,.about-main h2{margin-top:9px}
+    .about-grid,.detail-grid{gap:24px}
+    .skills-grid{grid-template-columns:minmax(0,1fr)}
+    .footer-inner{flex-direction:column;justify-content:center;gap:12px;padding-block:24px}
+    .contact-card{padding:21px}
+    .detail-page{padding:35px 0 55px}
+    .nav-cv{display:none}
+}
+@media(max-width:480px){
+    .container{width:calc(100% - 32px)}
+    .nav{gap:6px}
+    .brand{font-size:17px;gap:7px}
+    .brand-mark{width:33px;height:33px}
+    .brand-mark svg{width:19px;height:19px}
+    .brand small{font-size:7px}
+    .nav-actions{gap:5px}
+    .icon-button{width:40px;height:40px}
+    .hero h1{font-size:clamp(38px,10vw,47px)}
+    .hero-visual{max-width:300px}
+    .portrait-inner{height:290px}
+    .portrait-caption{inset-inline:19px;bottom:19px;padding:9px;gap:8px}
+    .status-label{font-size:11px}
+    .btn{padding:11px 15px;font-size:13px}
+    .actions{gap:8px;margin-top:22px}
+    .service-grid,.projects-grid,.form-row{grid-template-columns:minmax(0,1fr)}
+    .mini-card{padding:17px}
+    .mini-card h3{font-size:17px}
+    .service-card,.skill-group,.project-content{padding:20px}
+    .contact-card{padding:18px}
+    .project-art{min-height:160px}
+    .empty-state{padding:17px;gap:12px}
+    .filter-button{padding:7px 11px;font-size:12px}
+    .hero-meta{font-size:11px}
+}
+@media(max-width:350px){
+    .container{width:calc(100% - 24px)}
+    .brand small{letter-spacing:.1em}
+    .icon-button{width:37px;height:40px}
+    .brand-mark{display:none}
+    .about-bento{grid-template-columns:minmax(0,1fr)}
+    .hero h1{font-size:36px}
+    .hero-visual{padding-inline:12px}
+    .portrait-inner{height:270px}
+}

@@ -1,0 +1,13 @@
+ .container { width: min(1300px, 90%); margin-inline: auto; }
+section { padding: 120px 0; }
+.skip-link { position: fixed; top: 8px; left: 8px; z-index: 10000; padding: 12px; background: var(--primary); color: #fff; transform: translateY(-150%); }
+.skip-link:focus { transform: none; }
+.unavailable { opacity: .58; cursor: not-allowed; }
+.btn.unavailable:hover, .btn-cv.unavailable:hover { transform: none; box-shadow: none; }
+.btn-outline { background: transparent; }
+.project-placeholder { display: grid; align-content: center; justify-items: center; gap: 10px; height: 100%; color: var(--text-light); background: linear-gradient(135deg, #18181b, #142038); font-size: 14px; }
+.project-placeholder i { font-size: 42px; color: #60a5fa; }
+.project-buttons .unavailable { flex: 1; text-align: center; padding: 12px 6px; border-radius: 10px; background: var(--surface-light); font-size: 14px; }
+.contact__item > div:last-child { min-width: 0; overflow-wrap: anywhere; }
+.social__links .unavailable { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 12px; color: var(--text-light); }
+.form-notice { color: var(--text-light); font-size: 14px; }
