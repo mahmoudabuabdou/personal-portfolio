@@ -68,7 +68,7 @@ content without modifying source code.
 
 ### 📊 Admin Dashboard
 
-![Admin Dashboard](screenshots/dashboard.webp)
+![Admin Dashboard](screenshots/dashboard.jpeg)
 
 ---
 
