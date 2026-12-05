@@ -37,38 +37,26 @@ content without modifying source code.
 
 ---
 
+
+---
+
 ## 📸 Project Screenshots
 
 ### 🌙 Dark Mode
 
-<details>
-<summary>View full website</summary>
-
-![Dark Mode](screenshots/home-dark.jpeg)
-
-</details>
+![Dark Mode](./screenshots/home-dark.jpeg)
 
 ### ☀️ Light Mode
 
-<details>
-<summary>View full website</summary>
-
-![Light Mode](screenshots/home-light.webp)
-
-</details>
+![Light Mode](./screenshots/home-light.jpeg)
 
 ### 🌐 Arabic Interface — RTL
 
-<details>
-<summary>View Arabic interface</summary>
-
-![Arabic Interface](screenshots/arabic.webp)
-
-</details>
+![Arabic Interface](./screenshots/arabic.jpeg)
 
 ### 📊 Admin Dashboard
 
-![Admin Dashboard](screenshots/dashboard.jpeg)
+![Admin Dashboard](./screenshots/dashboard.jpeg)
 
 ---
 
