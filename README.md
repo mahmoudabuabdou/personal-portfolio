@@ -35,6 +35,43 @@ content without modifying source code.
 
 ---
 
+---
+
+## 📸 Project Screenshots
+
+### 🌙 Dark Mode
+
+<details>
+<summary>View full website</summary>
+
+![Dark Mode](screenshots/home-dark.webp)
+
+</details>
+
+### ☀️ Light Mode
+
+<details>
+<summary>View full website</summary>
+
+![Light Mode](screenshots/home-light.webp)
+
+</details>
+
+### 🌐 Arabic Interface — RTL
+
+<details>
+<summary>View Arabic interface</summary>
+
+![Arabic Interface](screenshots/arabic.webp)
+
+</details>
+
+### 📊 Admin Dashboard
+
+![Admin Dashboard](screenshots/dashboard.webp)
+
+---
+
 ## ✨ Key Features
 
 ### User Interface
